@@ -1,0 +1,8 @@
+{
+  "description": "Planet Farm, a 3D farm game app for Android and iOS inspired by Colheita Feliz, with planting, watering, harvesting, coins, XP, levels, seed shop and saved progress.",
+  "entry": "client/dist/index.html",
+  "name": "Planet Farm",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "planet-farm"
+}
